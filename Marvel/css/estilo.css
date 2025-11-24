@@ -1,0 +1,197 @@
+ * {
+     margin: 0;
+     padding: 0;
+     border: 0;
+ }
+
+ body {
+     background-image: url(bg_texture.png);
+ }
+
+ header {
+     position: sticky;
+     margin: 0 auto;
+     width: 100%;
+     height: 70px;
+     background-color: #0067dc;
+     z-index: 1;
+     display: flex;
+     justify-content: space-between;
+ }
+
+ .area-logo {
+     margin-left: 100px;
+ }
+
+ .area-logo img {
+     width: 140px;
+ }
+
+ nav {
+     margin-right: 100px;
+
+ }
+
+ ul {
+     display: flex;
+     margin-top: 25px;
+ }
+
+ li {
+     padding: 0;
+     padding-left: 15px;
+     padding-right: 15px;
+     font-size: 18px;
+     text-decoration: bold;
+     text-transform: uppercase;
+     list-style: none;
+ }
+
+ li a {
+     color: white;
+     text-decoration: none;
+
+ }
+
+ ul li ul {
+     display: none;
+ }
+
+ li ul li {
+     background-color: #0067dc;
+     width: 180px;
+ }
+
+ .banner {
+     height: 850px;
+ }
+
+ .banner img {
+     margin: 0 auto;
+     width: 100%;
+ }
+
+ main {
+     max-width: 960px;
+     width: 100%;
+     margin: 0 auto;
+ }
+
+ section {
+     background-color: white;
+     border-radius: 20px;
+ }
+
+ .titulo {
+     align-items: center;
+     text-transform: uppercase;
+     padding: 20px;
+     margin-bottom: 10px;
+     font-size: 20pt;
+ }
+
+ .marvel-heroes .conteudo {
+     padding: 25px;
+     text-align: justify;
+     display: flex;
+
+ }
+
+ .marvel-heroes .conteudo img {
+     padding: 20px;
+     width: 200px;
+     align-content: center;
+
+
+ }
+
+ hr {
+     border-top: 3px;
+     border-style: dotted;
+     border-color: grey;
+     width: 50%;
+     margin-top: 20px;
+     margin-bottom: 20px;
+     margin-left: auto;
+     margin-right: auto;
+ }
+
+ .characters div img {
+     align-content: space-evenly;
+     padding: 14px;
+     width: 200px;
+     height: 100%;
+ }
+
+ .history {
+     background-image: url(background.jpeg);
+     background-size: 100%;
+     padding: 20px;
+     text-align: center;
+ }
+
+ .history-texto {
+     text-align: center;
+     display: flex;
+ }
+
+ .esquerda,
+ .direita {
+     margin: 30px;
+ }
+
+ .direita {}
+
+ .history-texto p {
+     color: black;
+     font-size: 16pt;
+     text-align: justify;
+     background-color: white;
+     padding: 0;
+     padding-left: 20px;
+     padding-right: 20px;
+ }
+
+ footer {
+     background-color: #4271a8;
+ }
+
+ footer img {
+     width: 100%;
+ }
+
+ @media only screen and (max-width:960px) {
+    header {
+         justify-content: center;
+     }
+     .banner {
+        height: 50%;
+    }
+
+    main {
+         width: 100%;
+         margin: 0;
+    }
+    nav{
+        display: none;
+    }
+    .marvel-heroes{
+        display: block;
+    }
+    .history-texto {
+        text-align: center;
+        display: flow-root;
+    }
+    .marvel-heroes .conteudo {
+        padding: 25px;
+        text-align: center;
+        display: block;
+    }
+
+    section {
+         width: 100%;
+         border-radius: 0;
+     }
+
+
+ }
